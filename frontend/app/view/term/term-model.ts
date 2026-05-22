@@ -721,6 +721,18 @@ export class TermViewModel implements ViewModel {
                 event.stopPropagation();
                 return false;
             }
+            if (keyutil.checkKeyPressed(waveEvent, "Option:ArrowLeft")) {
+                this.sendDataToController("\x1bb"); // ESC+b (backward word)
+                event.preventDefault();
+                event.stopPropagation();
+                return false;
+            }
+            if (keyutil.checkKeyPressed(waveEvent, "Option:ArrowRight")) {
+                this.sendDataToController("\x1bf"); // ESC+f (forward word)
+                event.preventDefault();
+                event.stopPropagation();
+                return false;
+            }
         }
         if (keyutil.checkKeyPressed(waveEvent, "Shift:Enter")) {
             const shiftEnterNewlineAtom = getOverrideConfigAtom(this.blockId, "term:shiftenternewline");

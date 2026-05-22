@@ -160,6 +160,8 @@ const inputKeyMap = new Map<string, boolean>([
     ["Cmd:Shift:z", true],
     ["Cmd:ArrowLeft", true],
     ["Cmd:ArrowRight", true],
+    ["Option:ArrowLeft", true],
+    ["Option:ArrowRight", true],
     ["Cmd:Backspace", true],
     ["Cmd:Delete", true],
     ["Shift:ArrowLeft", true],
